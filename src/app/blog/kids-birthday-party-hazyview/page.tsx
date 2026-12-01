@@ -145,7 +145,7 @@ export default function KidsBirthdayPartyHazyviewPage() {
             <TLDR
               items={[
                 "A kids' birthday at Kanaan works as part of a stay, not a stand-alone venue hire — the pool, entertainment room and covered venue all come with a booked room or pitch.",
-                "On-farm activities: a pool with a play structure, a pool table and foosball, the mango grove, and (for older kids) an early self-drive into Kruger, 30–45 minutes away.",
+                "A simple run of play keeps younger kids from flagging: pool first, a mango-grove treasure hunt, cake under cover, then the pool table and foosball for the wind-down.",
                 `From R${site.pricing.fromZAR} per person sharing; the covered venue seats ${site.capacity.wedding.indoor}, ${site.capacity.wedding.withMarquee} with a marquee, if the party grows into a wider family gathering.`,
                 "Self-catering kitchenettes for the cake, or a continental breakfast and braai dinner on order — we don't sell a décor or entertainer package.",
                 "Honest safety note: the pool is not lifeguard-supervised, so bring an adult whose job for the afternoon is watching the water.",
@@ -277,10 +277,6 @@ export default function KidsBirthdayPartyHazyviewPage() {
                 title: "Fire and stars",
                 body: "A communal braai in the evening, and a sky dark enough that the stars do the work a games console can't.",
               },
-              {
-                title: "Walking trails",
-                body: "Marked trails from the gate, out through the macadamias — a good length for an energetic school-age child, less so for a toddler.",
-              },
             ]}
           />
         </Section>
@@ -319,6 +315,41 @@ export default function KidsBirthdayPartyHazyviewPage() {
             </figure>
           </div>
         </div>
+
+        <Section className="pb-0!">
+          <div className="prose-kanaan mx-auto max-w-5xl">
+            <H2 className="mb-4">
+              A simple run of play, so the little ones don&rsquo;t flag
+            </H2>
+            <p>
+              A weekend away gives teenagers plenty to fill an afternoon.
+              A five-year-old needs the day to have a shape, or the
+              excitement burns out before the cake does. None of this
+              needs booking or buying in — just bring the kit in your
+              own car.
+            </p>
+          </div>
+          <NumberedList
+            items={[
+              {
+                title: "Start in the pool",
+                body: "Straight off the drive, while the adults unpack — it tires the littlest ones out early and keeps them easy to manage.",
+              },
+              {
+                title: "A mango-grove treasure hunt",
+                body: "Hide five or six clues at real landmarks — the gate sign, the viewpoint, the braai stand, the entertainment room door — ending at a small prize bag you brought. Twenty minutes, no equipment beyond paper and a pen.",
+              },
+              {
+                title: "Cake under the covered venue",
+                body: "Move everyone out of the sun and away from the pool edge for the cutting and the candles — the ceremonial bit of the day.",
+              },
+              {
+                title: "Wind down with the pool table & cartoons",
+                body: "Once the excitement crashes, the entertainment room's television, pool table and foosball carry the group through to bedtime.",
+              },
+            ]}
+          />
+        </Section>
 
         <Section className="pb-0!">
           <div className="prose-kanaan mx-auto max-w-5xl">
