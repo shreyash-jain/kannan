@@ -490,8 +490,8 @@ export const posts: Post[] = [
     category: "guide",
     status: "live",
     href: "/blog/airport-transfers-hazyview-kruger",
-    image: img.cabHazyviewAirportPickup.src,
-    imageAlt: img.cabHazyviewAirportPickup.alt,
+    image: img.cabHazyviewRoadHero.src,
+    imageAlt: img.cabHazyviewRoadHero.alt,
     datePublished: "2026-11-25",
     readingMinutes: 8,
     excerpt:

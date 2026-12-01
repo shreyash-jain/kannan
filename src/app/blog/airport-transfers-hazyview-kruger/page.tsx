@@ -132,7 +132,7 @@ export const metadata = createBlogPostMetadata({
   title: headline,
   description:
     "Planning a Kruger trip? Compare airport transfers, Kanaan Transfers and local minibus taxis for getting from KMIA to Hazyview — honest pricing, safety notes, and how to book before you fly.",
-  image: img.cabHazyviewAirportPickup,
+  image: img.cabHazyviewRoadHero,
   datePublished,
   category: "guide",
 });
@@ -146,7 +146,7 @@ export default function AirportTransfersHazyviewKrugerPage() {
           description:
             "A complete, honest comparison of airport transfer options for travellers flying into KMIA for Hazyview and Kruger National Park: private transfer companies, Kanaan Transfers, and local minibus taxis.",
           path: "/blog/airport-transfers-hazyview-kruger",
-          image: img.cabHazyviewAirportPickup.src,
+          image: img.cabHazyviewRoadHero.src,
           datePublished,
         })}
       />
@@ -154,8 +154,8 @@ export default function AirportTransfersHazyviewKrugerPage() {
 
       <article>
         <BlogHero
-          image={img.cabHazyviewAirportPickup.src}
-          alt={img.cabHazyviewAirportPickup.alt}
+          image={img.cabHazyviewRoadHero.src}
+          alt={img.cabHazyviewRoadHero.alt}
           eyebrow="Guide · Getting Around"
           title={headline}
           intro="There's no Uber waiting at Kruger Mpumalanga International Airport. Here's an honest look at the three ways travellers actually get from KMIA to Hazyview — what each one costs, and what each one trades away."
@@ -272,23 +272,6 @@ export default function AirportTransfersHazyviewKrugerPage() {
             </p>
           </div>
 
-          <div className="mx-auto max-w-5xl px-5 lg:px-8">
-            <figure>
-              <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
-                <Image
-                  src={img.cabHazyviewRoadHero.src}
-                  alt={img.cabHazyviewRoadHero.alt}
-                  fill
-                  sizes="(min-width: 1024px) 1024px, 100vw"
-                  className="object-cover"
-                />
-              </div>
-              <figcaption className="mt-3 text-center text-xs text-muted">
-                Whichever option you choose, the R40 is the road everyone
-                arrives on.
-              </figcaption>
-            </figure>
-          </div>
         </Section>
 
         <Section className="pt-0!">
