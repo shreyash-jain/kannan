@@ -46,12 +46,16 @@ import {
 // rather than repeating them.
 //
 // Imagery: every frame is a real, existing photograph of Kanaan already in
-// the library (poolReal, venueShadeLawn, poolSecond, entertainmentPoolTable,
+// the library (poolReal, venueShadeLawn, pool, entertainmentPoolTable,
 // campingMango). An earlier draft also used kidsSafariBinoculars, which
 // turned out to be one of the dedicated *generated* shots from the Family &
 // Kids guide (Blog 4), not a real photo — removed 2026-11-24 per the
 // client's standing rule against AI images for off-farm scenes, since no
 // licensed real Kruger wildlife photo exists in the library to replace it.
+// poolSecond was swapped for the plain `pool` slot on 2026-12-04: Anneli
+// confirmed the jungle gym/play structure next to the pool is gone, and
+// poolSecond's alt text and every caption built around it assumed it was
+// still there.
 //
 // Prices are 2026 figures from site.ts / rooms.ts, repeated in the Sources
 // block where external (the Kruger conservation fee).
@@ -68,7 +72,7 @@ const faqs = [
   },
   {
     q: "What outdoor activities can kids do at a birthday party in Hazyview?",
-    a: "Swimming at the play structure, the pool table and foosball in the entertainment room, a wander through the mango grove, and — for children old enough to sit still in a car for a couple of hours — an early self-drive into Kruger, about 30–45 minutes from our gate. None of it needs booking ahead; it's included once you're staying.",
+    a: "Swimming in the pool, the pool table and foosball in the entertainment room, a wander through the mango grove, and — for children old enough to sit still in a car for a couple of hours — an early self-drive into Kruger, about 30–45 minutes from our gate. None of it needs booking ahead; it's included once you're staying.",
   },
   {
     q: "What should I look for in a kids' party venue near Hazyview?",
@@ -259,7 +263,7 @@ export default function KidsBirthdayPartyHazyviewPage() {
             items={[
               {
                 title: "Swim",
-                body: "The pool is kept ready year-round, with a play structure, shade and seating around it — where most birthday afternoons here actually end up.",
+                body: "The pool is kept ready year-round, with shade and seating around it — where most birthday afternoons here actually end up.",
               },
               {
                 title: "Pool table & foosball",
@@ -286,16 +290,16 @@ export default function KidsBirthdayPartyHazyviewPage() {
             <figure>
               <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
                 <Image
-                  src={img.poolSecond.src}
-                  alt={img.poolSecond.alt}
+                  src={img.pool.src}
+                  alt={img.pool.alt}
                   fill
                   sizes="(min-width: 1024px) 512px, 100vw"
                   className="object-cover"
                 />
               </div>
               <figcaption className="mt-3 text-center text-xs text-muted">
-                The play structure at the pool — the first place most
-                children head once the car is unpacked.
+                The pool at Kanaan — still the first place most children
+                head once the car is unpacked.
               </figcaption>
             </figure>
             <figure>
