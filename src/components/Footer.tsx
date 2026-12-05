@@ -27,11 +27,6 @@ export function Footer() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link href="/terms-and-conditions" className="hover:text-ochre">
-                Terms &amp; Conditions
-              </Link>
-            </li>
           </ul>
         </div>
 
@@ -99,13 +94,19 @@ export function Footer() {
       </div>
 
       <div className="border-t border-bone/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-3 px-5 py-5 text-xs text-bone/60 md:flex-row md:items-center lg:px-8">
+        {/* The extra right padding below 1700px keeps the link clear of the
+            floating WhatsApp and ride buttons, which would otherwise cover it. */}
+        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-3 px-5 py-5 text-xs text-bone/60 md:flex-row md:items-center md:pr-56 lg:pl-8 min-[1700px]:pr-8">
           <p>
-            © {new Date().getFullYear()} {site.name}. All rights reserved.
+            © {new Date().getFullYear()} {site.name}. All rights reserved. Hosted
+            by {site.hosts.join(" & ")} · Hazyview, Mpumalanga
           </p>
-          <p>
-            Hosted by {site.hosts.join(" & ")} · Hazyview, Mpumalanga
-          </p>
+          <Link
+            href="/terms-and-conditions"
+            className="shrink-0 hover:text-ochre"
+          >
+            Terms &amp; Conditions
+          </Link>
         </div>
         {/* Legal operator line — wording fixed for Meta business verification. */}
         <div className="mx-auto max-w-7xl px-5 pb-5 text-xs leading-relaxed text-bone/55 lg:px-8">
