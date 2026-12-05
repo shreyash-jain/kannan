@@ -27,6 +27,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/terms-and-conditions" className="hover:text-ochre">
+                Terms &amp; Conditions
+              </Link>
+            </li>
           </ul>
         </div>
 
