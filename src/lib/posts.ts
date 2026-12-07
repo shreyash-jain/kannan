@@ -470,6 +470,20 @@ export const posts: Post[] = [
     excerpt:
       "Most itineraries treat Hazyview as a drive-through on the way to Kruger. The Kruger gates, the Panorama Route, the Sabie waterfalls and a genuine adventure day all sit within about forty-five minutes — here's why it deserves its own days, and a good place to stay while you explore them.",
   },
+  {
+    chapter: "Families & Groups",
+    title:
+      "Beyond the Safari: Why Hazyview Is Perfect for Family Holidays, Group Trips and Outdoor Experiences",
+    category: "guide",
+    status: "live",
+    href: "/blog/beyond-the-safari-hazyview-family-group-holidays",
+    image: img.lowveldViewReal.src,
+    imageAlt: img.lowveldViewReal.alt,
+    datePublished: "2026-12-07",
+    readingMinutes: 7,
+    excerpt:
+      "Not everyone in your car wants to be up before five. How to plan a Hazyview holiday for a family or group: when to go into Kruger, what to do on the days you don't, and where everyone sleeps.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */
