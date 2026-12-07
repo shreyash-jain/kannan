@@ -497,6 +497,20 @@ export const posts: Post[] = [
     excerpt:
       "Private transfer company, Kanaan Transfers, or local minibus taxi? An honest, priced comparison of every way to get from KMIA to Hazyview — plus the Kruger gates and the Panorama Route once you've landed.",
   },
+  {
+    chapter: "Families & Groups",
+    title:
+      "Beyond the Safari: Why Hazyview Is Perfect for Family Holidays, Group Trips and Outdoor Experiences",
+    category: "guide",
+    status: "live",
+    href: "/blog/beyond-the-safari-hazyview-family-group-holidays",
+    image: img.lowveldViewReal.src,
+    imageAlt: img.lowveldViewReal.alt,
+    datePublished: "2026-12-07",
+    readingMinutes: 7,
+    excerpt:
+      "Not everyone in your car wants to be up before five. How to plan a Hazyview holiday for a family or group: when to go into Kruger, what to do on the days you don't, and where everyone sleeps.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */
