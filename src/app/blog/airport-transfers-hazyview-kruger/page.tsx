@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Section, Eyebrow, H2 } from "@/components/Section";
 import { CTA } from "@/components/CTA";
@@ -402,22 +401,6 @@ export default function AirportTransfersHazyviewKrugerPage() {
               </Link>
               .
             </p>
-
-            <figure className="float-right ml-5 mb-3 w-32 sm:w-40">
-              <div className="overflow-hidden rounded-xl border border-black/5 shadow-sm">
-                <Image
-                  src={img.cabKanaanTransfersScreenshot.src}
-                  alt={img.cabKanaanTransfersScreenshot.alt}
-                  width={img.cabKanaanTransfersScreenshot.width}
-                  height={img.cabKanaanTransfersScreenshot.height}
-                  sizes="160px"
-                  className="h-auto w-full"
-                />
-              </div>
-              <figcaption className="mt-2 text-center text-[11px] leading-snug text-muted">
-                Confirmed over WhatsApp, before you fly.
-              </figcaption>
-            </figure>
 
             <H2 className="mb-4">Best Places to Visit From Hazyview</H2>
             <p>
