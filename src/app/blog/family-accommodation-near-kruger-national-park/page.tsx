@@ -297,7 +297,7 @@ export default function FamilyAccommodationNearKrugerPage() {
               },
               {
                 title: "Open space, the pool, and the braai after it",
-                body: "Lawns, trails, the groves and a waterfall on our own land — plus the pool, with a play structure beside it. Braai facilities mean supper happens outside while the children are still running around.",
+                body: "Lawns, trails, the groves and a waterfall on our own land — plus the pool. Braai facilities mean supper happens outside while the children are still running around.",
               },
               {
                 title: "Camping under the mango grove",
@@ -320,16 +320,16 @@ export default function FamilyAccommodationNearKrugerPage() {
             <figure>
               <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
                 <Image
-                  src={img.poolSecond.src}
-                  alt={img.poolSecond.alt}
+                  src={img.pool.src}
+                  alt={img.pool.alt}
                   fill
                   sizes="(min-width: 1024px) 512px, 100vw"
                   className="object-cover"
                 />
               </div>
               <figcaption className="mt-3 text-center text-xs text-muted">
-                The pool, and the play structure beyond it — where every hot
-                Kruger afternoon on this farm ends up.
+                The pool — where every hot Kruger afternoon on this farm
+                ends up.
               </figcaption>
             </figure>
             <figure>
