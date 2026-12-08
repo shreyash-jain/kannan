@@ -586,10 +586,10 @@ export default function HazyviewChristmasFamilyVacationPage() {
             <h3 className={h3}>5. Slowing down at Kanaan Guest Farm</h3>
             <p>
               This part of the holiday doesn&rsquo;t need a booking. The farm
-              is fully fenced, so children can go between the pool, the play
-              structure and the forty-year-old mango grove while you sit in
-              the shade. There&rsquo;s a waterfall and rock pool on our own
-              land, a short walk away. Most units have a kitchenette, and
+              is fully fenced, so children can go between the pool and the
+              forty-year-old mango grove while you sit in the shade.
+              There&rsquo;s a waterfall and rock pool on our own land, a
+              short walk away. Most units have a kitchenette, and
               there&rsquo;s a braai for the evenings.
             </p>
           </div>
@@ -598,7 +598,7 @@ export default function HazyviewChristmasFamilyVacationPage() {
         <div className="mx-auto max-w-5xl px-5 lg:px-8">
           <div className="grid gap-4 md:grid-cols-2">
             {[
-              { image: img.poolSecond, caption: "The pool and the play structure beside it, where most December afternoons on the farm end up." },
+              { image: img.pool, caption: "The pool, where most December afternoons on the farm end up." },
               { image: img.waterfall, caption: "And the waterfall on our own land, a short walk from the rooms." },
             ].map((p) => (
               <figure key={p.image.src}>

@@ -263,7 +263,7 @@ export default function HomePage() {
               img.lodgeBougainvillea,
               img.lodgeKitchenWood,
               img.lodgeBathroomPine,
-              img.poolSecond,
+              img.pool,
               img.lodgeMultiBed,
               img.venueTables,
               img.pillows,
