@@ -511,6 +511,20 @@ export const posts: Post[] = [
     excerpt:
       "Not everyone in your car wants to be up before five. How to plan a Hazyview holiday for a family or group: when to go into Kruger, what to do on the days you don't, and where everyone sleeps.",
   },
+  {
+    chapter: "Celebrations",
+    title:
+      "Planning a Destination Celebration in the Lowveld? Discover the Charm of Farm-Style Events",
+    category: "guide",
+    status: "live",
+    href: "/blog/destination-celebrations-lowveld-farm-events",
+    image: pro(6052).src,
+    imageAlt: pro(6052).alt,
+    datePublished: "2026-12-09",
+    readingMinutes: 6,
+    excerpt:
+      "A celebration on a farm is really a weekend. What the covered venue seats, who sleeps where, the house rules we would rather you heard now, and a Friday-to-Sunday plan for a destination celebration in the Lowveld.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */
