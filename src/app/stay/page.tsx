@@ -44,6 +44,12 @@ export default function StayPage() {
               two nights or more, or R{site.pricing.singleNightZAR} for a
               single night.
             </p>
+            <a
+              href="#map"
+              className="mt-3 inline-block text-sm font-medium text-ochre underline decoration-ochre/50 underline-offset-4 hover:text-ochre-deep"
+            >
+              See the farm map &darr;
+            </a>
           </div>
           <SharePage
             url={`${site.url}/stay`}
