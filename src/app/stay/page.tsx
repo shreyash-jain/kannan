@@ -4,6 +4,7 @@ import { Section, Eyebrow, H2, Lede } from "@/components/Section";
 import { RoomCard } from "@/components/RoomCard";
 import { AmenityList } from "@/components/AmenityList";
 import { CTA } from "@/components/CTA";
+import { FarmMap } from "@/components/FarmMap";
 import { SharePage } from "@/components/SharePage";
 import { rooms, spaces, diningCard, roomPhotos } from "@/data/rooms";
 import { site, whatsappLink } from "@/lib/site";
@@ -99,6 +100,24 @@ export default function StayPage() {
           />
         </div>
       </Section>
+
+      {/* The farm map — Anneli, 2026-12-09: "Please add to Website". */}
+      <section id="map" className="scroll-mt-24 border-t border-black/5">
+        <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+          <div className="max-w-3xl">
+            <Eyebrow>Farm map</Eyebrow>
+            <H2 className="mt-2">Find your room.</H2>
+            <Lede>
+              Everything on the farm is a short walk from reception — even the
+              events venue, the furthest spot, is only a minute or two away.
+              Tap a room to see where it is and how many it sleeps.
+            </Lede>
+          </div>
+          <div className="mt-8">
+            <FarmMap />
+          </div>
+        </div>
+      </section>
 
       {/* Dining — owner confirmed 2026-05-11: breakfast R60 continental on
           request, dinner on request (local dishes / braai), no halaal */}

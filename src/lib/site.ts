@@ -138,10 +138,17 @@ export const site = {
     cashFree: true, // card on file, charged after the trip
   },
   capacity: {
-    sleepingTotal: 50, // ~40–50 person sleeping capacity across rooms
+    // Anneli's room finder, 2026-12-09 (the farm map on /stay): the rooms
+    // sleep 54, or 59 with rooms 1 and 5 at full stretch. Keep it equal to
+    // roomTotals.pax in src/data/farmMap.ts.
+    sleepingTotal: 54,
     backpackersBeds: 8,
     campsitePitches: 10,
-    campingPeople: 80, // Anneli, 2026-09-01: "Camping up to 80" (was 120)
+    // Anneli, 2026-12-09: "Camping 20 pax, max 40 pax (in case of events)".
+    // campingPeople is the event maximum, which is what the copy means by it
+    // ("when the camping ground opens for a wedding ... up to N"). Was 80.
+    campingPeople: 40,
+    campingPeopleStandard: 20,
     wedding: {
       indoor: 60,
       withMarquee: 100,
