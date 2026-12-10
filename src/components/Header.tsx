@@ -192,10 +192,11 @@ function Caret() {
   );
 }
 
-/** The two pages that belong under Stay but are not rooms in the catalogue. */
+/** The pages under Stay that are not rooms in the catalogue. */
 const stayExtras = [
   { href: "/camping", label: "Camping — pitches under the mango trees" },
   { href: "/facilities", label: "Facilities — what is on the farm" },
+  { href: "/stay#map", label: "Farm map — find your room" },
 ];
 
 /**
