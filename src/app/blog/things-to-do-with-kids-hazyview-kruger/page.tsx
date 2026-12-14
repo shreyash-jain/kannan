@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     q: "What about toddlers — what suits the littlest ones?",
-    a: "Keep it gentle and close to water. A short early Kruger drive (home before the heat), a paddle at the Mac Mac Pools on the Panorama Route, the farm pool and its play structure, the mango grove to toddle around, the easy walk to the farm's own waterfall, and the reptile park for a bit of undercover wonder. Toddlers don't need a packed itinerary — they need a pool, some shade and an early night, all of which we have in abundance.",
+    a: "Keep it gentle and close to water. A short early Kruger drive (home before the heat), a paddle at the Mac Mac Pools on the Panorama Route, the farm pool, the mango grove to toddle around, the easy walk to the farm's own waterfall, and the reptile park for a bit of undercover wonder. Toddlers don't need a packed itinerary — they need a pool, some shade and an early night, all of which we have in abundance.",
   },
   {
     q: "Can we self-cater, and will fussy eaters be okay?",
@@ -449,8 +449,8 @@ export default function FamilyKidsGuidePage() {
             variant="grid"
             items={[
               {
-                title: "The pool & play structure",
-                body: "The single most-used attraction of any family stay. The pool, the palms, a play structure beside it and a brick deck for the grown-ups — this is where most afternoons happily end up.",
+                title: "The pool",
+                body: "The single most-used attraction of any family stay. The pool, the palms and a brick deck for the grown-ups — this is where most afternoons happily end up.",
               },
               {
                 title: "A fully fenced farm",
@@ -482,16 +482,15 @@ export default function FamilyKidsGuidePage() {
             <figure>
               <div className="relative aspect-[3/2] overflow-hidden rounded-2xl">
                 <Image
-                  src={img.poolSecond.src}
-                  alt={img.poolSecond.alt}
+                  src={img.pool.src}
+                  alt={img.pool.alt}
                   fill
                   sizes="(min-width: 1024px) 512px, 100vw"
                   className="object-cover"
                 />
               </div>
               <figcaption className="mt-3 text-center text-xs text-muted">
-                The pool and the kids&rsquo; play structure — where most farm
-                afternoons end up.
+                The pool — where most farm afternoons end up.
               </figcaption>
             </figure>
             <figure>

@@ -415,6 +415,88 @@ export const posts: Post[] = [
     excerpt:
       "Five things to check before you book a guest farm near Kruger, how Kanaan in Hazyview measures up, a guest farm against a rest camp inside the park, how many nights to stay and a four-day itinerary.",
   },
+  {
+    chapter: "Getting Around",
+    title:
+      "No Uber in the Lowveld? How to Get Around Hazyview Without Your Own Car",
+    category: "guide",
+    status: "live",
+    href: "/blog/getting-around-hazyview-without-a-car",
+    image: img.lowveldPanorama.src,
+    imageAlt: img.lowveldPanorama.alt,
+    datePublished: "2026-11-03",
+    readingMinutes: 6,
+    excerpt:
+      "How to do a Hazyview and Kruger week without hiring a car: the airport transfer, the five ways to get around that actually work, three ways into Kruger, and what to look for in accommodation when you aren't driving.",
+  },
+  {
+    title:
+      "Early-Morning Kruger Game Drive From Hazyview: Reach the Gate Before Sunrise With Kanaan Transfers",
+    chapter: "Getting Around",
+    category: "guide",
+    status: "live",
+    href: "/blog/early-morning-kruger-game-drive-hazyview",
+    image: img.lowveldPanorama.src,
+    imageAlt: img.lowveldPanorama.alt,
+    datePublished: "2026-11-11",
+    readingMinutes: 5,
+    excerpt:
+      "No Uber in Hazyview, and the Kruger gate opens at 05:30. Gate times by season, when to leave the farm, and how to book a dawn lift to Phabeni.",
+  },
+  {
+    chapter: "Getting Around",
+    title:
+      "Hazyview Airport Transfer: Book Your Kanaan Transfers Pickup Before You Land at KMIA",
+    category: "guide",
+    status: "live",
+    href: "/blog/hazyview-airport-transfer-kmia",
+    image: img.cabHazyviewAirportPickup.src,
+    imageAlt: img.cabHazyviewAirportPickup.alt,
+    datePublished: "2026-11-16",
+    readingMinutes: 7,
+    excerpt:
+      "Landing at KMIA? Exactly what to send Kanaan Transfers before you fly — flight number, passengers, luggage — what happens the moment you land, and what to do if your flight changes.",
+  },
+  {
+    chapter: "Why Hazyview",
+    title: "5 Reasons to Add Hazyview to Your South Africa Bucket List",
+    category: "guide",
+    status: "live",
+    href: "/blog/5-reasons-to-visit-hazyview-south-africa",
+    image: img.hazyviewThingsToDoHero.src,
+    imageAlt: img.hazyviewThingsToDoHero.alt,
+    datePublished: "2026-11-19",
+    readingMinutes: 6,
+    excerpt:
+      "Most itineraries treat Hazyview as a drive-through on the way to Kruger. The Kruger gates, the Panorama Route, the Sabie waterfalls and a genuine adventure day all sit within about forty-five minutes — here's why it deserves its own days, and a good place to stay while you explore them.",
+  },
+  {
+    chapter: "Family celebrations",
+    title: "Planning a Kids' Birthday Party in Hazyview? Bring It to the Farm for a Weekend",
+    category: "guide",
+    status: "live",
+    href: "/blog/kids-birthday-party-hazyview",
+    image: img.poolReal.src,
+    imageAlt: img.poolReal.alt,
+    datePublished: "2026-11-23",
+    readingMinutes: 6,
+    excerpt:
+      "Skip the function room and the balloon-arch delivery fee. A pool with a play structure, an entertainment room, a mango grove and a covered venue — how a kids' birthday actually works at Kanaan, what it costs in real 2026 rand, and the honest safety notes nobody puts on a brochure.",
+  },
+  {
+    chapter: "Getting Around",
+    title:
+      "Airport Transfers in Hazyview: A Complete Guide for Travellers Visiting Kruger National Park",
+    category: "guide",
+    status: "live",
+    href: "/blog/airport-transfers-hazyview-kruger",
+    image: img.cabHazyviewRoadHero.src,
+    imageAlt: img.cabHazyviewRoadHero.alt,
+    datePublished: "2026-11-25",
+    readingMinutes: 8,
+    excerpt:
+      "Private transfer company, Kanaan Transfers, or local minibus taxi? An honest, priced comparison of every way to get from KMIA to Hazyview — plus the Kruger gates and the Panorama Route once you've landed.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */

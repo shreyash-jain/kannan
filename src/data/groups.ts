@@ -49,7 +49,7 @@ export const groupTypes: GroupType[] = [
     ],
     body: [
       "The thing teachers ask about first is not the beds — it is whether they can account for everybody. The whole property is fenced with a single motorised gate, and both owners live on site, so there is one way in and one way out and somebody is always here.",
-      "Beyond that it is space. Dorm beds in the wooden house, rooms across the lodge, and a camping ground under forty-year-old mango trees that takes another eighty. A whole grade can be outside at the same time without anyone being on top of anyone else.",
+      "Beyond that it is space. Dorm beds in the wooden house, rooms across the lodge, and a camping ground under forty-year-old mango trees that takes another forty. A whole grade can be outside at the same time without anyone being on top of anyone else.",
     ],
     pull: "Trails start at our own fence — no bus needed to go walking.",
     bodyImage: pro(6052),

@@ -538,12 +538,6 @@ export const img = {
     width: 1200,
     height: 1600,
   },
-  poolSecond: {
-    src: cldImage("pool-second"),
-    alt: "The pool at Kanaan from the other side — brick edge, palms, the kids' play structure beyond.",
-    width: 1200,
-    height: 1500,
-  },
   poolSunset: {
     src: cldImage("pool-sunset"),
     alt: "The pool at Kanaan at sunset — brick-paved edge, palms in silhouette, a soft pink and blue sky over the Lowveld beyond.",
@@ -667,7 +661,7 @@ export const img = {
   // Only the Hazyview-specific kid scenes with no existing asset are new.
   // Generate from docs/blog-4-image-prompts.md, save public/images/<id>.jpg,
   // then run scripts/upload-to-cloudinary.py. The farm beats reuse real
-  // Kanaan photos (poolSecond, campingMango, waterfall, lodgeFamilyTwin,
+  // Kanaan photos (pool, campingMango, waterfall, lodgeFamilyTwin,
   // poolSunset) and the Kruger/Panorama beats reuse the Blog 2/3 scene shots
   // (graskopGorgeLift, macMacFalls, krugerWinterWaterhole, impalaLambingSummer).
   familyKrugerKidsHero: {
