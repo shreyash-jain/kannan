@@ -376,6 +376,20 @@ export const posts: Post[] = [
       "Camping inside Kruger or just outside it? Kruger campsite prices on top of the daily park fee, a worked cost example for South African and international couples, and why a pitch on the doorstep in Hazyview usually costs less.",
   },
   {
+    chapter: "Camping",
+    title:
+      "Forget Expensive Resorts: Affordable Camping Experiences Near Kruger National Park",
+    category: "guide",
+    status: "live",
+    href: "/blog/affordable-camping-near-kruger-national-park",
+    image: img.campingMango.src,
+    imageAlt: img.campingMango.alt,
+    datePublished: "2026-12-18",
+    readingMinutes: 5,
+    excerpt:
+      "Most of a Kruger holiday happens outside your room, so what is a resort charging you for? What a camping pitch in Hazyview gives you from R250 a night, where camping is the worse choice, and when to book a room instead.",
+  },
+  {
     chapter: "Getting Around",
     title: "Need a Cab in Hazyview? Here's the Easiest Way to Get Around",
     category: "guide",
