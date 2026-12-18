@@ -92,7 +92,7 @@ const baseMetadata = createBlogPostMetadata({
   slug: "affordable-camping-near-kruger-national-park",
   title: headline,
   description: `Affordable camping near Kruger National Park from ${r(campTwo)} a night for two: what a resort charges for, what a pitch under the mango trees gives you, and when to book a room instead.`,
-  image: img.campingMango,
+  image: img.campingAvenue,
   datePublished,
   category: "guide",
 });
@@ -145,7 +145,7 @@ export default function AffordableCampingNearKrugerPage() {
           description:
             "Why pay for a resort on a Kruger holiday? What a resort charges for, what a camping pitch in Hazyview gives you, where camping is the worse choice, and what camping at Kanaan Guest Farm costs.",
           path: "/blog/affordable-camping-near-kruger-national-park",
-          image: img.campingMango.src,
+          image: img.campingAvenue.src,
           datePublished,
         })}
       />
@@ -153,8 +153,8 @@ export default function AffordableCampingNearKrugerPage() {
 
       <article>
         <BlogHero
-          image={img.campingMango.src}
-          alt={img.campingMango.alt}
+          image={img.campingAvenue.src}
+          alt={img.campingAvenue.alt}
           eyebrow="Guide · Affordable camping near Kruger"
           title={headline}
           titleSize="compact"
@@ -289,11 +289,11 @@ export default function AffordableCampingNearKrugerPage() {
           <div className="grid gap-4 md:grid-cols-2">
             <Figure
               image={img.campingGround}
-              caption="A tent among the mango trees, the shade you're paying for."
+              caption="Open pitches in the dappled shade of the mango trees."
             />
             <Figure
-              image={img.campingAvenue}
-              caption="The avenue of mango trees over the camping ground."
+              image={img.campfire}
+              caption="Open grass ringed by old mango trees, where evening braais happen."
             />
           </div>
         </div>
@@ -325,8 +325,8 @@ export default function AffordableCampingNearKrugerPage() {
           <div className="mx-auto mt-10 max-w-5xl px-5 lg:px-8">
             <div className="grid gap-4 md:grid-cols-2">
               <Figure
-                image={img.campfire}
-                caption="Where most camping evenings at Kanaan end up."
+                image={img.hilltopViewpoint}
+                caption="A shady lookout on the trails above the farm, with a fire grate on the rocks."
               />
               <Figure
                 image={img.poolReal}
