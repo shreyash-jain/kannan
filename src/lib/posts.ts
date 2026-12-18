@@ -382,8 +382,8 @@ export const posts: Post[] = [
     category: "guide",
     status: "live",
     href: "/blog/affordable-camping-near-kruger-national-park",
-    image: img.campingMango.src,
-    imageAlt: img.campingMango.alt,
+    image: img.campingAvenue.src,
+    imageAlt: img.campingAvenue.alt,
     datePublished: "2026-12-18",
     readingMinutes: 5,
     excerpt:
