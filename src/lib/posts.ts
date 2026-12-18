@@ -497,6 +497,20 @@ export const posts: Post[] = [
     excerpt:
       "Private transfer company, Kanaan Transfers, or local minibus taxi? An honest, priced comparison of every way to get from KMIA to Hazyview — plus the Kruger gates and the Panorama Route once you've landed.",
   },
+  {
+    chapter: "Celebrations",
+    title:
+      "Planning a Destination Celebration in the Lowveld? Discover the Charm of Farm-Style Events",
+    category: "guide",
+    status: "live",
+    href: "/blog/destination-celebrations-lowveld-farm-events",
+    image: pro(6052).src,
+    imageAlt: pro(6052).alt,
+    datePublished: "2026-12-09",
+    readingMinutes: 6,
+    excerpt:
+      "A celebration on a farm is really a weekend. What the covered venue seats, who sleeps where, the house rules we would rather you heard now, and a Friday-to-Sunday plan for a destination celebration in the Lowveld.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */
