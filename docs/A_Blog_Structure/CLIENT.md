@@ -76,6 +76,13 @@ Media does **not** live in the repo — it goes to Cloudinary and is referenced 
 *Append every new one, newest first, with the date and the reason. Never delete an entry
 — supersede it and say so.*
 
+- **Capacity: rooms sleep 54 (59 at most); camping is 20, up to 40 for events, and the
+  two are always counted apart** (Anneli, 2026-12-09, with her farm map). Supersedes the
+  2026-09-01 "camping up to 80" and the old "~50 beds". Now `site.capacity.sleepingTotal`,
+  `campingPeople` (the event maximum) and `campingPeopleStandard`. The room-by-room list
+  behind the 54 is `src/data/farmMap.ts`, shown as the farm map on `/stay#map`. Rooms with
+  two single beds carry an asterisk: they can be made up as a king at extra cost. *Why:*
+  the map's corner total and the copy elsewhere must agree.
 - **Start from real photos; do not generate one and wait to be told** (marketing,
   2026-11-03, getting-around post): "remove this, add original pics", about an AI guided
   Kruger drive. The post's AI hero went too, under the 2026-10-27 rule below. The library
@@ -202,4 +209,4 @@ Media does **not** live in the repo — it goes to Cloudinary and is referenced 
   strong. Check whether Cloudflare is blocking AI crawlers before advising on LLM
   visibility.
 
-*Last reviewed: 2026-11-06.*
+*Last reviewed: 2026-12-09.*
