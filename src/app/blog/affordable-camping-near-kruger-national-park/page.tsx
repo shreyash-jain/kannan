@@ -168,7 +168,7 @@ export default function AffordableCampingNearKrugerPage() {
           <div className="prose-kanaan mx-auto max-w-prose">
             <TLDR
               items={[
-                `A pitch is ${r(campTwo)} a night for two. The one Hazyview resort we found publishing a rate starts at ${r(resortChalet)} for a three-bedroom chalet.`,
+                `A pitch is ${r(campTwo)} a night for two. A three-bedroom chalet at a Hazyview resort starts at ${r(resortChalet)}.`,
                 "On a Kruger trip you're in the park from dawn, so most of what a resort charges for goes unused.",
                 "Camping isn't for everyone. Summer rain and heat are real, and we say when a room is the better call.",
               ]}
@@ -176,8 +176,8 @@ export default function AffordableCampingNearKrugerPage() {
 
             <p>
               {r(resortChalet)}. That is the &ldquo;from&rdquo; price for one
-              night in a three-bedroom chalet at a Hazyview resort, read off the
-              resort&rsquo;s own website. It sleeps six, so shared out fairly
+              night in a three-bedroom chalet at a Hazyview resort, as the resort
+              publishes it. It sleeps six, so shared out fairly
               it&rsquo;s about {r(resortEach)} each. Fair enough.
             </p>
             <p>
@@ -198,29 +198,10 @@ export default function AffordableCampingNearKrugerPage() {
             </p>
             <p>
               But on a Kruger trip most of it sits idle while you&rsquo;re in
-              the park. And you can&rsquo;t easily compare prices: several
-              Hazyview resorts show no rate on their own sites until you pick
-              dates in a booking engine, so we&rsquo;ve quoted only the one that
-              does (
-              <a
-                href="https://www.legacyhotels.co.za/kruger-park-lodge/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClass}
-              >
-                Kruger Park Lodge
-              </a>
-              ). The private reserves are a different product altogether: Sabi
-              Sabi&rsquo;s Bush Lodge is{" "}
-              <a
-                href="https://www.sabisabi.com/rates"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClass}
-              >
-                R29,600 per person a night
-              </a>
-              , with the game drives in that price.
+              the park. And prices are hard to compare, because many resorts
+              only show a rate once you&rsquo;ve picked dates. A luxury lodge
+              in a private reserve is a different product altogether: think
+              R29,600 per person a night, with the game drives in that price.
             </p>
           </div>
 
@@ -229,7 +210,7 @@ export default function AffordableCampingNearKrugerPage() {
               {
                 value: r(resortChalet),
                 label: "Resort chalet, from, a night",
-                body: "Three bedrooms, sleeps six. Kruger Park Lodge's own site.",
+                body: "Three bedrooms, sleeps six.",
               },
               {
                 value: r(campTwo),
@@ -437,14 +418,6 @@ export default function AffordableCampingNearKrugerPage() {
           <div className="prose-kanaan mx-auto max-w-prose">
             <Sources
               items={[
-                {
-                  label: "Kruger Park Lodge: chalet rates, from the property's own page",
-                  href: "https://www.legacyhotels.co.za/kruger-park-lodge/",
-                },
-                {
-                  label: "Sabi Sabi: rates, 1 March 2026 to 28 February 2027",
-                  href: "https://www.sabisabi.com/rates",
-                },
                 {
                   label: "SANParks: Kruger rates and entry fees",
                   href: "https://www.sanparks.org/parks/kruger/rates-entry-fees",
