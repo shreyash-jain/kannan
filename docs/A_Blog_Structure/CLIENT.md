@@ -76,6 +76,11 @@ Media does **not** live in the repo — it goes to Cloudinary and is referenced 
 *Append every new one, newest first, with the date and the reason. Never delete an entry
 — supersede it and say so.*
 
+- **Destination-celebration briefs may still ask for weddings: leave them out while parked**
+  (2026-12-09, destination-celebrations post). The brief had a wedding section and a wedding
+  venue keyword; both were dropped on the recommendation put to marketing, who told us to
+  continue. *Why:* Anneli parked all wedding content on 2026-09-01. Also never add rooms and
+  camping into one sleeping figure (see the capacity rule below).
 - **Capacity: rooms sleep 54 (59 at most); camping is 20, up to 40 for events, and the
   two are always counted apart** (Anneli, 2026-12-09, with her farm map). Supersedes the
   2026-09-01 "camping up to 80" and the old "~50 beds". Now `site.capacity.sleepingTotal`,
