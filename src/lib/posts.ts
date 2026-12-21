@@ -376,6 +376,20 @@ export const posts: Post[] = [
       "Camping inside Kruger or just outside it? Kruger campsite prices on top of the daily park fee, a worked cost example for South African and international couples, and why a pitch on the doorstep in Hazyview usually costs less.",
   },
   {
+    chapter: "Camping",
+    title:
+      "One Weekend, Endless Memories: Planning the Perfect Family Camping Escape in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/family-camping-weekend-hazyview",
+    image: img.campingAvenueWide.src,
+    imageAlt: img.campingAvenueWide.alt,
+    datePublished: "2026-12-21",
+    readingMinutes: 6,
+    excerpt:
+      "A Friday-to-Sunday family camping plan in Hazyview: when to arrive, a Saturday morning in Kruger, the afternoon at the pool, what to pack for children, and when a room is the better choice.",
+  },
+  {
     chapter: "Getting Around",
     title: "Need a Cab in Hazyview? Here's the Easiest Way to Get Around",
     category: "guide",
