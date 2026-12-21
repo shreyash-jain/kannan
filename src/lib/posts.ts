@@ -390,6 +390,20 @@ export const posts: Post[] = [
       "Most of a Kruger holiday happens outside your room, so what is a resort charging you for? What a camping pitch in Hazyview gives you from R250 a night, where camping is the worse choice, and when to book a room instead.",
   },
   {
+    chapter: "Camping",
+    title:
+      "One Weekend, Endless Memories: Planning the Perfect Family Camping Escape in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/family-camping-weekend-hazyview",
+    image: img.campingAvenueWide.src,
+    imageAlt: img.campingAvenueWide.alt,
+    datePublished: "2026-12-21",
+    readingMinutes: 6,
+    excerpt:
+      "A Friday-to-Sunday family camping plan in Hazyview: when to arrive, a Saturday morning in Kruger, the afternoon at the pool, what to pack for children, and when a room is the better choice.",
+  },
+  {
     chapter: "Getting Around",
     title: "Need a Cab in Hazyview? Here's the Easiest Way to Get Around",
     category: "guide",
