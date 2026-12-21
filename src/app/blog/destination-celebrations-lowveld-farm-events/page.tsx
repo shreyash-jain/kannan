@@ -39,7 +39,8 @@ import {
 // Corrections to the brief:
 //   1. "100–150 guests with the camping ground" is not a seated figure.
 //      We seat 60 under cover and 100 with a marquee; we can sleep about
-//      50 in beds plus up to 80 camping (about 130).
+//      54 in the rooms, and camping up to 40 for events. Counted apart
+//      (Anneli, 2026-12-09): never add the two together.
 //   2. Check-out is by 10:00 and quiet hours start at 23:00 — both said
 //      plainly, because a "relaxed Sunday" has a clock on it.
 //   3. Kanaan Transfers is one four-seater, so it is not a guest shuttle.
@@ -87,7 +88,7 @@ const faqs = [
   },
   {
     q: "How many guests can Kanaan Guest Farm accommodate for events?",
-    a: `The covered venue seats ${site.capacity.wedding.indoor}, or about ${site.capacity.wedding.withMarquee} with a marquee. Around ${site.capacity.sleepingTotal} sleep in beds and up to ${site.capacity.campingPeople} can camp. Confirm numbers with us for your date.`,
+    a: `The covered venue seats ${site.capacity.wedding.indoor}, or about ${site.capacity.wedding.withMarquee} with a marquee. The rooms sleep ${site.capacity.sleepingTotal} and up to ${site.capacity.campingPeople} can camp. Confirm numbers with us for your date.`,
   },
   {
     q: "Does Kanaan Guest Farm offer accommodation for event guests?",
@@ -155,7 +156,7 @@ export default function DestinationCelebrationsLowveldPage() {
             <TLDR
               items={[
                 "A destination celebration in the Lowveld works best as a weekend: arrive Friday, celebrate Saturday, a short slow morning on Sunday.",
-                `Kanaan seats ${site.capacity.wedding.indoor} under cover and about ${site.capacity.wedding.withMarquee} with a marquee. About ${site.capacity.sleepingTotal} sleep in beds, up to ${site.capacity.campingPeople} camp.`,
+                `Kanaan seats ${site.capacity.wedding.indoor} under cover and about ${site.capacity.wedding.withMarquee} with a marquee. The rooms sleep ${site.capacity.sleepingTotal}; up to ${site.capacity.campingPeople} more can camp.`,
                 "House rules: quiet hours from 23:00, no alcohol at the pool, check-out by 10:00. Otherwise bring your own drinks.",
                 `Rooms from R${site.pricing.fromZAR} per person sharing (2+ nights). No décor, coordinator or package.`,
               ]}
@@ -317,11 +318,9 @@ export default function DestinationCelebrationsLowveldPage() {
                 body: "A marquee on the lawn, by arrangement.",
               },
               {
-                value: String(
-                  site.capacity.sleepingTotal + site.capacity.campingPeople,
-                ),
-                label: "Can sleep on the farm",
-                body: `About ${site.capacity.sleepingTotal} in beds and up to ${site.capacity.campingPeople} camping.`,
+                value: String(site.capacity.sleepingTotal),
+                label: "Sleep in the rooms",
+                body: `Camping is counted apart: up to ${site.capacity.campingPeople} more for events.`,
               },
             ]}
           />
