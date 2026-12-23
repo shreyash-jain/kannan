@@ -567,6 +567,20 @@ export const posts: Post[] = [
     excerpt:
       "Plan around two clocks: your landing time and the gate closing time. Flights into KMIA, a slow arrival day, gate hours, 2026/27 park fees and a four-day Kruger itinerary from Hazyview.",
   },
+  {
+    chapter: "Getting Around",
+    title:
+      "Rental Car, No Stress: Your Complete Guide to Airport Pickups and Local Transfers in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/rental-car-airport-pickups-hazyview",
+    image: img.lowveldPanorama.src,
+    imageAlt: img.lowveldPanorama.alt,
+    datePublished: "2026-12-22",
+    readingMinutes: 6,
+    excerpt:
+      "Hire a car at Kruger Mpumalanga Airport or book a transfer? What to have ready at the desk, the drive to Hazyview, taking a rental into Kruger and getting local lifts.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */
