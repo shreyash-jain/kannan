@@ -376,6 +376,20 @@ export const posts: Post[] = [
       "Camping inside Kruger or just outside it? Kruger campsite prices on top of the daily park fee, a worked cost example for South African and international couples, and why a pitch on the doorstep in Hazyview usually costs less.",
   },
   {
+    chapter: "Camping",
+    title:
+      "Forget Expensive Resorts: Affordable Camping Experiences Near Kruger National Park",
+    category: "guide",
+    status: "live",
+    href: "/blog/affordable-camping-near-kruger-national-park",
+    image: img.campingAvenue.src,
+    imageAlt: img.campingAvenue.alt,
+    datePublished: "2026-12-18",
+    readingMinutes: 5,
+    excerpt:
+      "Most of a Kruger holiday happens outside your room, so what is a resort charging you for? What a camping pitch in Hazyview gives you from R250 a night, where camping is the worse choice, and when to book a room instead.",
+  },
+  {
     chapter: "Getting Around",
     title: "Need a Cab in Hazyview? Here's the Easiest Way to Get Around",
     category: "guide",
@@ -510,6 +524,20 @@ export const posts: Post[] = [
     readingMinutes: 6,
     excerpt:
       "A celebration on a farm is really a weekend. What the covered venue seats, who sleeps where, the house rules we would rather you heard now, and a Friday-to-Sunday plan for a destination celebration in the Lowveld.",
+  },
+  {
+    chapter: "Planning",
+    title:
+      "From Airport to Adventure: How to Plan a Seamless Kruger Holiday Starting in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/kruger-holiday-starting-in-hazyview",
+    image: img.lowveldPanorama.src,
+    imageAlt: img.lowveldPanorama.alt,
+    datePublished: "2026-12-22",
+    readingMinutes: 6,
+    excerpt:
+      "Plan around two clocks: your landing time and the gate closing time. Flights into KMIA, a slow arrival day, gate hours, 2026/27 park fees and a four-day Kruger itinerary from Hazyview.",
   },
   {
     chapter: "Getting Around",
