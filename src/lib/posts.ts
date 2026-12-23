@@ -376,6 +376,20 @@ export const posts: Post[] = [
       "Camping inside Kruger or just outside it? Kruger campsite prices on top of the daily park fee, a worked cost example for South African and international couples, and why a pitch on the doorstep in Hazyview usually costs less.",
   },
   {
+    chapter: "Camping",
+    title:
+      "Forget Expensive Resorts: Affordable Camping Experiences Near Kruger National Park",
+    category: "guide",
+    status: "live",
+    href: "/blog/affordable-camping-near-kruger-national-park",
+    image: img.campingAvenue.src,
+    imageAlt: img.campingAvenue.alt,
+    datePublished: "2026-12-18",
+    readingMinutes: 5,
+    excerpt:
+      "Most of a Kruger holiday happens outside your room, so what is a resort charging you for? What a camping pitch in Hazyview gives you from R250 a night, where camping is the worse choice, and when to book a room instead.",
+  },
+  {
     chapter: "Getting Around",
     title: "Need a Cab in Hazyview? Here's the Easiest Way to Get Around",
     category: "guide",
@@ -483,6 +497,45 @@ export const posts: Post[] = [
     readingMinutes: 7,
     excerpt:
       "Not everyone in your car wants to be up before five. How to plan a Hazyview holiday for a family or group: when to go into Kruger, what to do on the days you don't, and where everyone sleeps.",
+    chapter: "Family celebrations",
+    title: "Planning a Kids' Birthday Party in Hazyview? Bring It to the Farm for a Weekend",
+    category: "guide",
+    status: "live",
+    href: "/blog/kids-birthday-party-hazyview",
+    image: img.poolReal.src,
+    imageAlt: img.poolReal.alt,
+    datePublished: "2026-11-23",
+    readingMinutes: 6,
+    excerpt:
+      "Skip the function room and the balloon-arch delivery fee. A pool with a play structure, an entertainment room, a mango grove and a covered venue — how a kids' birthday actually works at Kanaan, what it costs in real 2026 rand, and the honest safety notes nobody puts on a brochure.",
+  },
+  {
+    chapter: "Getting Around",
+    title:
+      "Airport Transfers in Hazyview: A Complete Guide for Travellers Visiting Kruger National Park",
+    category: "guide",
+    status: "live",
+    href: "/blog/airport-transfers-hazyview-kruger",
+    image: img.cabHazyviewRoadHero.src,
+    imageAlt: img.cabHazyviewRoadHero.alt,
+    datePublished: "2026-11-25",
+    readingMinutes: 8,
+    excerpt:
+      "Private transfer company, Kanaan Transfers, or local minibus taxi? An honest, priced comparison of every way to get from KMIA to Hazyview — plus the Kruger gates and the Panorama Route once you've landed.",
+  },
+  {
+    chapter: "Celebrations",
+    title:
+      "Planning a Destination Celebration in the Lowveld? Discover the Charm of Farm-Style Events",
+    category: "guide",
+    status: "live",
+    href: "/blog/destination-celebrations-lowveld-farm-events",
+    image: pro(6052).src,
+    imageAlt: pro(6052).alt,
+    datePublished: "2026-12-09",
+    readingMinutes: 6,
+    excerpt:
+      "A celebration on a farm is really a weekend. What the covered venue seats, who sleeps where, the house rules we would rather you heard now, and a Friday-to-Sunday plan for a destination celebration in the Lowveld.",
   },
 ];
 

@@ -76,6 +76,16 @@ Media does **not** live in the repo — it goes to Cloudinary and is referenced 
 *Append every new one, newest first, with the date and the reason. Never delete an entry
 — supersede it and say so.*
 
+- **Do not name other lodges or resorts in a post** (marketing, 2026-12-21, affordable-camping post): "you can put the price without mentioning a name". Quote the comparison price unnamed, and leave their names and links out of the body, stat cards and Sources. Keep where the figure came from in the page's code comment so it can be re-checked. *Why:* our post should not send readers to another business.
+- **Hazyview resorts mostly hide their rates** (2026-12-18, affordable-camping post). Hazyview Cabanas and ANEW show no nightly price on their own sites until dates are chosen in a booking engine; aggregator prices are not a primary source. Only Kruger Park Lodge's own page publishes one (three-bedroom chalet from R5,437, max 6). Say plainly that others don't publish; don't borrow lekkeslaap figures. *Why:* the verify-against-primary-source rule.
+- **Check what a "campfire" or "mango" slot really shows before captioning it** (2026-12-18). `img.campfire` is open grass ringed by mango trees, not a fire; `img.campingMango` has a person and a power box in frame and made a poor banner. Look at every image before using it. `img.campingAvenue` (sunlit avenue, blue sky) is the best camping banner we hold.
+- **Capacity: rooms sleep 54 (59 at most); camping is 20, up to 40 for events, and the
+  two are always counted apart** (Anneli, 2026-12-09, with her farm map). Supersedes the
+  2026-09-01 "camping up to 80" and the old "~50 beds". Now `site.capacity.sleepingTotal`,
+  `campingPeople` (the event maximum) and `campingPeopleStandard`. The room-by-room list
+  behind the 54 is `src/data/farmMap.ts`, shown as the farm map on `/stay#map`. Rooms with
+  two single beds carry an asterisk: they can be made up as a king at extra cost. *Why:*
+  the map's corner total and the copy elsewhere must agree.
 - **Start from real photos; do not generate one and wait to be told** (marketing,
   2026-11-03, getting-around post): "remove this, add original pics", about an AI guided
   Kruger drive. The post's AI hero went too, under the 2026-10-27 rule below. The library
@@ -202,4 +212,4 @@ Media does **not** live in the repo — it goes to Cloudinary and is referenced 
   strong. Check whether Cloudflare is blocking AI crawlers before advising on LLM
   visibility.
 
-*Last reviewed: 2026-11-06.*
+*Last reviewed: 2026-12-09.*

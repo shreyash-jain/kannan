@@ -428,7 +428,7 @@ export default function FiveReasonsHazyviewPage() {
             },
             {
               title: "Camping under the mango trees",
-              body: "Ten powered pitches, room for up to eighty, under forty-year-old shade trees.",
+              body: "Ten powered pitches, room for up to forty, under forty-year-old shade trees.",
             },
           ]}
         />
