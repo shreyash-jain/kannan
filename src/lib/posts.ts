@@ -525,6 +525,20 @@ export const posts: Post[] = [
     excerpt:
       "A celebration on a farm is really a weekend. What the covered venue seats, who sleeps where, the house rules we would rather you heard now, and a Friday-to-Sunday plan for a destination celebration in the Lowveld.",
   },
+  {
+    chapter: "Planning",
+    title:
+      "From Airport to Adventure: How to Plan a Seamless Kruger Holiday Starting in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/kruger-holiday-starting-in-hazyview",
+    image: img.lowveldPanorama.src,
+    imageAlt: img.lowveldPanorama.alt,
+    datePublished: "2026-12-22",
+    readingMinutes: 6,
+    excerpt:
+      "Plan around two clocks: your landing time and the gate closing time. Flights into KMIA, a slow arrival day, gate hours, 2026/27 park fees and a four-day Kruger itinerary from Hazyview.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */
