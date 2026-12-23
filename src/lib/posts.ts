@@ -511,6 +511,20 @@ export const posts: Post[] = [
     excerpt:
       "A celebration on a farm is really a weekend. What the covered venue seats, who sleeps where, the house rules we would rather you heard now, and a Friday-to-Sunday plan for a destination celebration in the Lowveld.",
   },
+  {
+    chapter: "Getting Around",
+    title:
+      "Rental Car, No Stress: Your Complete Guide to Airport Pickups and Local Transfers in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/rental-car-airport-pickups-hazyview",
+    image: img.lowveldPanorama.src,
+    imageAlt: img.lowveldPanorama.alt,
+    datePublished: "2026-12-22",
+    readingMinutes: 6,
+    excerpt:
+      "Hire a car at Kruger Mpumalanga Airport or book a transfer? What to have ready at the desk, the drive to Hazyview, taking a rental into Kruger and getting local lifts.",
+  },
 ];
 
 /** A post that has actually shipped — narrowed so `href` is guaranteed. */
