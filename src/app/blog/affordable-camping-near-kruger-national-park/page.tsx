@@ -71,6 +71,14 @@ const linkClass =
 
 const faqs = [
   {
+    q: "Where can I camp near Kruger National Park?",
+    a: `Hazyview is a handy base outside the park. Our campsite is on the farm, ${gateMin} to ${gateMax} minutes from Phabeni gate, with a power point and tap at every pitch.`,
+  },
+  {
+    q: "When is the best time to camp near Kruger?",
+    a: "May to August is the comfortable stretch, with dry weather and mild days. Nights get cold, so bring a warm sleeping bag. December to March is hot and humid, with afternoon storms.",
+  },
+  {
     q: "How much is affordable camping near Kruger National Park at Kanaan?",
     a: `${r(campTwo)} a night for two people sharing a pitch, or ${r(campSolo)} a night on your own. Each pitch has its own power point and tap. Ask us about pensioner and long-stay discounts.`,
   },
@@ -91,7 +99,7 @@ const faqs = [
 const baseMetadata = createBlogPostMetadata({
   slug: "affordable-camping-near-kruger-national-park",
   title: headline,
-  description: `Affordable camping near Kruger National Park, in Hazyview, from ${r(campTwo)} a night for two: what a resort charges for, what a pitch under the mango trees gives you, and when to book a room instead.`,
+  description: `Affordable camping near Kruger National Park, in Hazyview, from ${r(campTwo)} a night for two. What you get for it, where a resort wins, and when to book a room instead.`,
   image: img.campingAvenue,
   datePublished,
   category: "guide",
@@ -147,6 +155,7 @@ export default function AffordableCampingNearKrugerPage() {
           path: "/blog/affordable-camping-near-kruger-national-park",
           image: img.campingAvenue.src,
           datePublished,
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={faqLd(faqs)} />
@@ -334,7 +343,7 @@ export default function AffordableCampingNearKrugerPage() {
 
         <Section className="pt-0!">
           <div className="prose-kanaan mx-auto max-w-prose">
-            <H2 className="mb-4">What to bring.</H2>
+            <H2 className="mb-4">What to bring camping in Hazyview.</H2>
           </div>
           <NumberedList
             items={[
