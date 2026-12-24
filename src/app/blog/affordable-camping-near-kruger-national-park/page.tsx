@@ -177,17 +177,18 @@ export default function AffordableCampingNearKrugerPage() {
           <div className="prose-kanaan mx-auto max-w-prose">
             <TLDR
               items={[
-                `A pitch is ${r(campTwo)} a night for two. A three-bedroom chalet at a Hazyview resort starts at ${r(resortChalet)}.`,
+                `Our pitches are ${r(campTwo)} a night for two. For comparison, a three-bedroom chalet at a resort elsewhere in the Hazyview district can start at ${r(resortChalet)}, subject to availability.`,
                 "On a Kruger trip you're in the park from dawn, so most of what a resort charges for goes unused.",
                 "Camping isn't for everyone. Summer rain and heat are real, and we say when a room is the better call.",
               ]}
             />
 
             <p>
-              {r(resortChalet)}. That is the &ldquo;from&rdquo; price for one
-              night in a three-bedroom chalet at a Hazyview resort, as the resort
-              publishes it. It sleeps six, so shared out fairly
-              it&rsquo;s about {r(resortEach)} each. Fair enough.
+              A night in a three-bedroom chalet at a resort in the Hazyview
+              district can start at {r(resortChalet)}, subject to availability.
+              That isn&rsquo;t our rate. It&rsquo;s a general guide to resort
+              pricing around us. Such a chalet sleeps six, so shared out
+              fairly it&rsquo;s about {r(resortEach)} each. Fair enough.
             </p>
             <p>
               Now think about what a Kruger holiday looks like. Out of bed in
@@ -217,14 +218,14 @@ export default function AffordableCampingNearKrugerPage() {
           <StatGrid
             stats={[
               {
-                value: r(resortChalet),
-                label: "Resort chalet, from, a night",
-                body: "Three bedrooms, sleeps six.",
+                value: r(campTwo),
+                label: "Our campsite: a pitch for two, a night",
+                body: `${r(campSolo)} if you're on your own.`,
               },
               {
-                value: r(campTwo),
-                label: "A pitch for two, a night",
-                body: `${r(campSolo)} if you're on your own.`,
+                value: r(resortChalet),
+                label: "Not our rate: resort chalets in the Hazyview district",
+                body: "A general guide, from, a night for a three-bedroom chalet sleeping six. Subject to availability.",
               },
               {
                 value: `${gateMin}–${gateMax} min`,
