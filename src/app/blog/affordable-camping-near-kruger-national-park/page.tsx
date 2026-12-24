@@ -99,7 +99,7 @@ const faqs = [
 const baseMetadata = createBlogPostMetadata({
   slug: "affordable-camping-near-kruger-national-park",
   title: headline,
-  description: `Affordable camping near Kruger National Park from ${r(campTwo)} a night for two. What you get for it, where a resort wins, and when to book a room instead.`,
+  description: `Affordable camping near Kruger National Park, in Hazyview, from ${r(campTwo)} a night for two. What you get for it, where a resort wins, and when to book a room instead.`,
   image: img.campingAvenue,
   datePublished,
   category: "guide",
@@ -198,7 +198,7 @@ export default function AffordableCampingNearKrugerPage() {
               and why we&rsquo;ll also tell you where it loses.
             </p>
 
-            <H2 className="mb-4 mt-12">Camping vs resort near Kruger: what you&rsquo;re paying for.</H2>
+            <H2 className="mb-4 mt-12">Camping vs a resort near Kruger: what you&rsquo;re paying for.</H2>
             <p>
               Reception, a restaurant, a room made up every morning, air
               conditioning, a pool bar, someone to carry the bags. Some of that
@@ -235,12 +235,27 @@ export default function AffordableCampingNearKrugerPage() {
           />
 
           <div className="prose-kanaan mx-auto max-w-prose">
-            <H2 className="mb-4">What a pitch under the mango trees gives you.</H2>
+            <H2 className="mb-4">What cheap camping near Kruger gets you at Kanaan.</H2>
             <p>
               Less than a resort, and exactly what you use. We have {pitches}{" "}
               pitches under forty-year-old mango trees, and the shade matters
               more than you&rsquo;d think when a Lowveld afternoon sits at
               thirty-odd degrees.
+            </p>
+          </div>
+
+          <div className="prose-kanaan mx-auto mt-10 max-w-prose">
+            <H2 className="mb-4">A camping day near Kruger, start to finish.</H2>
+            <p>
+              Picture a June morning. The alarm goes in the dark, the kettle
+              boils on your own power point, and the car is rolling before the
+              light is. Phabeni gate is {gateMin} to {gateMax}{" "}
+              minutes away, so
+              you&rsquo;re inside the park while the animals are still on the
+              move. By lunch you&rsquo;re back, dusty and hungry, with the pool
+              and the shade of the mango trees waiting. Come evening it&rsquo;s
+              the communal fire. That is the whole holiday, and the bed for it
+              cost {r(campTwo)}.
             </p>
           </div>
 
@@ -265,7 +280,7 @@ export default function AffordableCampingNearKrugerPage() {
               },
               {
                 title: "Hosts, not a front desk",
-                body: "Anneli or Matthew will welcome you, and there's free WiFi when you need to ring home.",
+                body: "Anneli or Matthew will welcome you, and there's free WiFi around the main areas when you need to ring home.",
               },
               {
                 title: "Your tent stays put",
@@ -290,7 +305,7 @@ export default function AffordableCampingNearKrugerPage() {
 
         <Section>
           <div className="prose-kanaan mx-auto max-w-prose">
-            <H2 className="mb-4">Where camping is the worse choice.</H2>
+            <H2 className="mb-4">When camping is the worse choice.</H2>
             <p>
               Summer here is hot and humid, and the afternoon storms roll in
               between about December and March. A tent in a proper thunderstorm
