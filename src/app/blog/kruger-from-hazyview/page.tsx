@@ -226,7 +226,14 @@ export default function KrugerGuidePage() {
               Kruger does not need a kit list the way a multi-day camp
               does. You are driving in your own car, four hours from
               breakfast, and you are coming back to a real bed. Pack like
-              that.
+              that. Sleeping under canvas instead? See our guide to{" "}
+              <Link
+                href="/blog/affordable-camping-near-kruger-national-park"
+                className="font-medium text-ochre underline decoration-ochre/50 underline-offset-4 hover:text-ochre-deep"
+              >
+                affordable camping near Kruger National Park
+              </Link>
+              .
             </p>
           </div>
           <NumberedList

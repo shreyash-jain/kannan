@@ -67,6 +67,7 @@ re-verify it against `origin/main` before trusting it.
 
 | Work | Branch | State | Next action |
 | --- | --- | --- | --- |
+| Search refresh of the affordable camping post (merged earlier in PR #66, live) | `blog-32-affordable-camping-seo` | **PR open into `main`** (2026-12-24). Two links into the post, two sub-headings, two FAQs, shorter description. | Merge only when marketing says publish. |
 | Arrival-day planning guide — `kruger-holiday-starting-in-hazyview` | `blog-34-kruger-holiday-starting-in-hazyview` | **On `preview`** (2026-12-23). Not merged. | Waiting on marketing. About 1,340 words. Real farm photos only. Open: (1) check R140/R692 against the SANParks rate card, which would not open on 2026-12-22; (2) narrow column, may get blank-space feedback; (3) the post says the cost guide predates the November 2026 fee change. |
 | Destination celebrations guide — `destination-celebrations-lowveld-farm-events` | `blog-31-destination-celebrations-lowveld` | **PR #63 open into `main`** (2026-12-21). On `preview` at the 2026-12-09 version. | Merge only when marketing says publish. Open: (1) Anneli to confirm whether a marquee can be arranged; (2) about 1,500 words against the ~1,300 default; (3) weddings left out while parked; (4) `preview` still shows the old camping/bed figures until refreshed. |
 | "Under the Mango Trees" | merged to `main` | **Done / live** | none |
