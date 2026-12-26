@@ -378,6 +378,20 @@ export const posts: Post[] = [
   {
     chapter: "Camping",
     title:
+      "One Weekend, Endless Memories: Planning the Perfect Family Camping Escape in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/family-camping-weekend-hazyview",
+    image: img.campingAvenueWide.src,
+    imageAlt: img.campingAvenueWide.alt,
+    datePublished: "2026-12-21",
+    readingMinutes: 6,
+    excerpt:
+      "A Friday-to-Sunday family camping plan in Hazyview: when to arrive, a Saturday morning in Kruger, the afternoon at the pool, what to pack for children, and when a room is the better choice.",
+  },
+  {
+    chapter: "Camping",
+    title:
       "Forget Expensive Resorts: Affordable Camping Experiences Near Kruger National Park",
     category: "guide",
     status: "live",
