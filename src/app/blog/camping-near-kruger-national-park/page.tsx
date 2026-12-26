@@ -516,6 +516,10 @@ export default function CampingNearKrugerPage() {
               <Link href="/camping" className={linkClass}>
                 camping page
               </Link>
+              . Still weighing a tent against a resort chalet? Read about{" "}
+              <Link href="/blog/affordable-camping-near-kruger-national-park" className={linkClass}>
+                affordable camping near Kruger National Park
+              </Link>
               .
             </p>
           </div>
