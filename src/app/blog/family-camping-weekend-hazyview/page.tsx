@@ -380,9 +380,9 @@ export default function FamilyCampingWeekendPage() {
                 body: `Two adults at ${r(feeAdult)}, two under-12s at ${r(feeChild)}. South Africans with ID.`,
               },
               {
-                value: `${gateMin}–${gateMax} min`,
-                label: "To Phabeni gate",
-                body: "From our gate, one way.",
+                value: r(breakfast),
+                label: "Continental breakfast, per person",
+                body: "Optional, on request. Ask us the day before.",
               },
             ]}
           />
@@ -458,7 +458,7 @@ export default function FamilyCampingWeekendPage() {
 
         <WhatsAppCTA
           title="Planning a family camping weekend?"
-          body={`A shaded pitch in Hazyview, ${gateMin}–${gateMax} minutes from Phabeni gate. Tell us your dates and your children's ages.`}
+          body="A shaded pitch in Hazyview for your family weekend. Tell us your dates and your children's ages."
           buttonLabel="Book a pitch on WhatsApp"
           pageKey="camping"
         />
