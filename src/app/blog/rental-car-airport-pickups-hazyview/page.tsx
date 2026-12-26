@@ -468,7 +468,7 @@ export default function RentalCarAirportPickupsHazyviewPage() {
         <Section className="pb-0!">
           <div className="prose-kanaan mx-auto max-w-5xl">
             <ClosingBlock
-              title="Before you book the flight"
+              title="Before you book car hire"
               thesis="Decide who is driving, then enjoy the road."
               body={
                 <>
