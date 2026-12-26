@@ -497,6 +497,8 @@ export const posts: Post[] = [
     readingMinutes: 7,
     excerpt:
       "Not everyone in your car wants to be up before five. How to plan a Hazyview holiday for a family or group: when to go into Kruger, what to do on the days you don't, and where everyone sleeps.",
+  },
+  {
     chapter: "Family celebrations",
     title: "Planning a Kids' Birthday Party in Hazyview? Bring It to the Farm for a Weekend",
     category: "guide",
