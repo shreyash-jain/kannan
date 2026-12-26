@@ -46,6 +46,7 @@ const urls = {
   kmiaShuttle: "https://www.kmiairport.co.za/shuttle-service-options/",
   avis: "https://www.avis.co.za/contact-avis/faqs",
   first: "https://www.firstcarrental.co.za/faqs",
+  hertz: "https://www.hertz.co.za/cross-border-policy/",
   sanparks:
     "https://www.sanparks.org/travel/plan/useful-information/rules-regulations",
   gates:
@@ -181,7 +182,7 @@ export default function RentalCarAirportPickupsHazyviewPage() {
           intro="Hire a car at the airport or let someone else drive? Here is how we'd decide, and how to make either one painless."
           byline="Anneli & Matthew"
           datePublished={datePublished}
-          readingMinutes={6}
+          readingMinutes={7}
         />
 
         <Section className="pb-0!">
@@ -266,6 +267,22 @@ export default function RentalCarAirportPickupsHazyviewPage() {
               gauge. Ask what happens if your flight is late or you return the
               car after hours, and what the insurance excess is for tyres and
               glass. Five dull minutes here save an argument later.
+            </p>
+          </div>
+        </Section>
+
+        <Section className="pt-0! pb-0!">
+          <div className="prose-kanaan mx-auto max-w-5xl">
+            <h3 className={h3}>Extras to check before you book</h3>
+            <p>
+              The daily rate is only part of the bill. Look at the insurance
+              excess, the daily kilometre limit, the charge for a second driver
+              and the fee for dropping the car at a different branch. If you
+              plan to drive on into Eswatini or Mozambique, ask first, because a
+              hire car needs the firm&rsquo;s{" "}
+              <Ext href={urls.hertz}>written permission to cross a border</Ext>. Need
+              an automatic or a child seat? Request it when you book, not at the
+              desk.
             </p>
           </div>
         </Section>
@@ -384,6 +401,54 @@ export default function RentalCarAirportPickupsHazyviewPage() {
 
         <Section className="pb-0!">
           <div className="prose-kanaan mx-auto max-w-5xl">
+            <H2 className="mb-4">Getting Back to the Airport: Returning Your Rental Car</H2>
+            <p>
+              {`Work backwards from your flight. The drive is about ${kmiaMin} minutes, and you still have to fill the tank, hand back the car and check in. `}
+              Refuel as your agreement asks and keep the slip. Check the boot,
+              the cubbyhole and under the seats, then photograph the car again
+              where you leave it. Taking a transfer instead? Send us your
+              departure time a few days ahead and we will agree when to leave
+              the farm.
+            </p>
+          </div>
+        </Section>
+
+        <Section className="pb-0!">
+          <div className="prose-kanaan mx-auto max-w-5xl">
+            <H2 className="mb-4">Arriving at Kanaan Guest Farm From the Airport</H2>
+            <p>
+              Kanaan is our family-run guest farm on the R40 in Hazyview. Anneli
+              and Matthew here, and we took it over in {site.ownedSince}. We
+              have self-catering lodge rooms, twin rooms, backpacker beds and
+              campsites under the mango trees, plus a swimming pool for the
+              afternoon you land. Rooms start at R{site.pricing.fromZAR} per
+              person sharing for two nights or more (R
+              {site.pricing.singleNightZAR} for one night), and camping is R
+              {site.pricing.campingTwoZAR} a night for two. See{" "}
+              <Link href="/stay" className={link}>
+                the rooms
+              </Link>{" "}
+              and{" "}
+              <Link href="/camping" className={link}>
+                campsites
+              </Link>
+              .
+            </p>
+            <p>
+              Check-in runs from 14:00 to 22:00, so tell us if your flight
+              lands in the evening. Check-out is from 05:00 to 10:00. For rooms,
+              WhatsApp {site.contact.whatsappDisplay}; for lifts, WhatsApp{" "}
+              {site.contact.whatsappRideDisplay}. You can also email{" "}
+              <a href={`mailto:${site.contact.email}`} className={link}>
+                {site.contact.email}
+              </a>
+              .
+            </p>
+          </div>
+        </Section>
+
+        <Section className="pb-0!">
+          <div className="prose-kanaan mx-auto max-w-5xl">
             <H2 className="mb-4">Frequently Asked Questions</H2>
             <div className="not-prose mt-8 divide-y divide-black/10 border-t border-black/10">
               {faqs.map((f) => (
@@ -426,6 +491,7 @@ export default function RentalCarAirportPickupsHazyviewPage() {
                 { label: "Kruger Mpumalanga International Airport — shuttle operators", href: urls.kmiaShuttle },
                 { label: "Avis South Africa — rental FAQs", href: urls.avis },
                 { label: "First Car Rental — FAQs", href: urls.first },
+                { label: "Hertz South Africa — cross-border policy", href: urls.hertz },
                 { label: "SANParks — rules and regulations", href: urls.sanparks },
                 { label: "Krugerpark.co.za — gate opening times", href: urls.gates },
               ]}

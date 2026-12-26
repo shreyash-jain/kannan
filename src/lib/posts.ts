@@ -549,7 +549,7 @@ export const posts: Post[] = [
     image: img.lowveldPanorama.src,
     imageAlt: img.lowveldPanorama.alt,
     datePublished: "2026-12-22",
-    readingMinutes: 6,
+    readingMinutes: 7,
     excerpt:
       "Hire a car at Kruger Mpumalanga Airport or book a transfer? What to have ready at the desk, the drive to Hazyview, taking a rental into Kruger and getting local lifts.",
   },
