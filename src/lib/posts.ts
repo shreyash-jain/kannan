@@ -378,6 +378,20 @@ export const posts: Post[] = [
   {
     chapter: "Camping",
     title:
+      "One Weekend, Endless Memories: Planning the Perfect Family Camping Escape in Hazyview",
+    category: "guide",
+    status: "live",
+    href: "/blog/family-camping-weekend-hazyview",
+    image: img.campingAvenueWide.src,
+    imageAlt: img.campingAvenueWide.alt,
+    datePublished: "2026-12-21",
+    readingMinutes: 6,
+    excerpt:
+      "A Friday-to-Sunday family camping plan in Hazyview: when to arrive, a Saturday morning in Kruger, the afternoon at the pool, what to pack for children, and when a room is the better choice.",
+  },
+  {
+    chapter: "Camping",
+    title:
       "Forget Expensive Resorts: Affordable Camping Experiences Near Kruger National Park",
     category: "guide",
     status: "live",
@@ -483,6 +497,20 @@ export const posts: Post[] = [
     readingMinutes: 6,
     excerpt:
       "Most itineraries treat Hazyview as a drive-through on the way to Kruger. The Kruger gates, the Panorama Route, the Sabie waterfalls and a genuine adventure day all sit within about forty-five minutes — here's why it deserves its own days, and a good place to stay while you explore them.",
+  },
+  {
+    chapter: "Families & Groups",
+    title:
+      "Beyond the Safari: Why Hazyview Is Perfect for Family Holidays, Group Trips and Outdoor Experiences",
+    category: "guide",
+    status: "live",
+    href: "/blog/beyond-the-safari-hazyview-family-group-holidays",
+    image: img.lowveldViewReal.src,
+    imageAlt: img.lowveldViewReal.alt,
+    datePublished: "2026-12-07",
+    readingMinutes: 7,
+    excerpt:
+      "Not everyone in your car wants to be up before five. How to plan a Hazyview holiday for a family or group: when to go into Kruger, what to do on the days you don't, and where everyone sleeps.",
   },
   {
     chapter: "Family celebrations",
