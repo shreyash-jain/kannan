@@ -71,6 +71,14 @@ const linkClass =
 
 const faqs = [
   {
+    q: "Where can I camp near Kruger National Park?",
+    a: `Hazyview is a handy base outside the park. Our campsite is on the farm, ${gateMin} to ${gateMax} minutes from Phabeni gate, with a power point and tap at every pitch.`,
+  },
+  {
+    q: "When is the best time to camp near Kruger?",
+    a: "May to August is the comfortable stretch, with dry weather and mild days. Nights get cold, so bring a warm sleeping bag. December to March is hot and humid, with afternoon storms.",
+  },
+  {
     q: "How much is affordable camping near Kruger National Park at Kanaan?",
     a: `${r(campTwo)} a night for two people sharing a pitch, or ${r(campSolo)} a night on your own. Each pitch has its own power point and tap. Ask us about pensioner and long-stay discounts.`,
   },
@@ -91,7 +99,7 @@ const faqs = [
 const baseMetadata = createBlogPostMetadata({
   slug: "affordable-camping-near-kruger-national-park",
   title: headline,
-  description: `Affordable camping near Kruger National Park from ${r(campTwo)} a night for two: what a resort charges for, what a pitch under the mango trees gives you, and when to book a room instead.`,
+  description: `Affordable camping near Kruger National Park, in Hazyview, from ${r(campTwo)} a night for two. What you get for it, where a resort wins, and when to book a room instead.`,
   image: img.campingAvenue,
   datePublished,
   category: "guide",
@@ -147,6 +155,7 @@ export default function AffordableCampingNearKrugerPage() {
           path: "/blog/affordable-camping-near-kruger-national-park",
           image: img.campingAvenue.src,
           datePublished,
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={faqLd(faqs)} />
@@ -168,17 +177,18 @@ export default function AffordableCampingNearKrugerPage() {
           <div className="prose-kanaan mx-auto max-w-prose">
             <TLDR
               items={[
-                `A pitch is ${r(campTwo)} a night for two. A three-bedroom chalet at a Hazyview resort starts at ${r(resortChalet)}.`,
+                `Our pitches are ${r(campTwo)} a night for two. For comparison, a three-bedroom chalet at a resort elsewhere in the Hazyview district can start at ${r(resortChalet)}, subject to availability.`,
                 "On a Kruger trip you're in the park from dawn, so most of what a resort charges for goes unused.",
                 "Camping isn't for everyone. Summer rain and heat are real, and we say when a room is the better call.",
               ]}
             />
 
             <p>
-              {r(resortChalet)}. That is the &ldquo;from&rdquo; price for one
-              night in a three-bedroom chalet at a Hazyview resort, as the resort
-              publishes it. It sleeps six, so shared out fairly
-              it&rsquo;s about {r(resortEach)} each. Fair enough.
+              A night in a three-bedroom chalet at a resort in the Hazyview
+              district can start at {r(resortChalet)}, subject to availability.
+              That isn&rsquo;t our rate. It&rsquo;s a general guide to resort
+              pricing around us. Such a chalet sleeps six, so shared out
+              fairly it&rsquo;s about {r(resortEach)} each. Fair enough.
             </p>
             <p>
               Now think about what a Kruger holiday looks like. Out of bed in
@@ -189,7 +199,7 @@ export default function AffordableCampingNearKrugerPage() {
               and why we&rsquo;ll also tell you where it loses.
             </p>
 
-            <H2 className="mb-4 mt-12">What a resort is charging you for.</H2>
+            <H2 className="mb-4 mt-12">Camping vs a resort near Kruger: what you&rsquo;re paying for.</H2>
             <p>
               Reception, a restaurant, a room made up every morning, air
               conditioning, a pool bar, someone to carry the bags. Some of that
@@ -208,14 +218,14 @@ export default function AffordableCampingNearKrugerPage() {
           <StatGrid
             stats={[
               {
-                value: r(resortChalet),
-                label: "Resort chalet, from, a night",
-                body: "Three bedrooms, sleeps six.",
+                value: r(campTwo),
+                label: "Our campsite: a pitch for two, a night",
+                body: `${r(campSolo)} if you're on your own.`,
               },
               {
-                value: r(campTwo),
-                label: "A pitch for two, a night",
-                body: `${r(campSolo)} if you're on your own.`,
+                value: r(resortChalet),
+                label: "Not our rate: resort chalets in the Hazyview district",
+                body: "A general guide, from, a night for a three-bedroom chalet sleeping six. Subject to availability.",
               },
               {
                 value: `${gateMin}–${gateMax} min`,
@@ -226,12 +236,27 @@ export default function AffordableCampingNearKrugerPage() {
           />
 
           <div className="prose-kanaan mx-auto max-w-prose">
-            <H2 className="mb-4">What a pitch under the mango trees gives you.</H2>
+            <H2 className="mb-4">What cheap camping near Kruger gets you at Kanaan.</H2>
             <p>
               Less than a resort, and exactly what you use. We have {pitches}{" "}
               pitches under forty-year-old mango trees, and the shade matters
               more than you&rsquo;d think when a Lowveld afternoon sits at
               thirty-odd degrees.
+            </p>
+          </div>
+
+          <div className="prose-kanaan mx-auto mt-10 max-w-prose">
+            <H2 className="mb-4">A camping day near Kruger, start to finish.</H2>
+            <p>
+              Picture a June morning. The alarm goes in the dark, the kettle
+              boils on your own power point, and the car is rolling before the
+              light is. Phabeni gate is {gateMin} to {gateMax}{" "}
+              minutes away, so
+              you&rsquo;re inside the park while the animals are still on the
+              move. By lunch you&rsquo;re back, dusty and hungry, with the pool
+              and the shade of the mango trees waiting. Come evening it&rsquo;s
+              the communal fire. That is the whole holiday, and the bed for it
+              cost {r(campTwo)}.
             </p>
           </div>
 
@@ -256,7 +281,7 @@ export default function AffordableCampingNearKrugerPage() {
               },
               {
                 title: "Hosts, not a front desk",
-                body: "Anneli or Matthew will welcome you, and there's free WiFi when you need to ring home.",
+                body: "Anneli or Matthew will welcome you, and there's free WiFi around the main areas when you need to ring home.",
               },
               {
                 title: "Your tent stays put",
@@ -281,7 +306,7 @@ export default function AffordableCampingNearKrugerPage() {
 
         <Section>
           <div className="prose-kanaan mx-auto max-w-prose">
-            <H2 className="mb-4">Where camping is the worse choice.</H2>
+            <H2 className="mb-4">When camping is the worse choice.</H2>
             <p>
               Summer here is hot and humid, and the afternoon storms roll in
               between about December and March. A tent in a proper thunderstorm
@@ -319,7 +344,7 @@ export default function AffordableCampingNearKrugerPage() {
 
         <Section className="pt-0!">
           <div className="prose-kanaan mx-auto max-w-prose">
-            <H2 className="mb-4">What to bring.</H2>
+            <H2 className="mb-4">What to bring camping in Hazyview.</H2>
           </div>
           <NumberedList
             items={[
