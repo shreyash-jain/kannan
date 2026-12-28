@@ -67,6 +67,7 @@ re-verify it against `origin/main` before trusting it.
 
 | Work | Branch | State | Next action |
 | --- | --- | --- | --- |
+| Rental car and airport pickups guide — `rental-car-airport-pickups-hazyview` | `blog-35-rental-car-airport-pickups-hazyview` | **PR #68 open into `main`**; on `preview` (2026-12-26). | Merge only when marketing says publish. Car-hire-led; links to the transfer and cab posts, so keep them distinct. Age, card and deposit rules are from Avis and First Car Rental (checked 2026-12-22). Real farm photos plus one code-built infographic. |
 | Search refresh of the affordable camping post (merged earlier in PR #66, live) | `blog-32-affordable-camping-seo` | **PR open into `main`** (2026-12-24). Two links into the post, two sub-headings, two FAQs, shorter description. | Merge only when marketing says publish. |
 | Families and groups guide: `beyond-the-safari-hazyview-family-group-holidays` | `blog-30-beyond-the-safari-hazyview` | **PR #62 open into `main`**. On `preview` (2026-12-07). Real farm photos only, about 1,600 words. | Waiting on marketing. Anneli to confirm: camping price, the waterfall safety line, and which breakfast price is current (R60 on facilities, R75 on packages; the post quotes neither). |
 | Family camping weekend guide — `family-camping-weekend-hazyview` | `blog-33-family-camping-weekend-hazyview` | **PR #69 merged into `main`** (2026-12-26). | Open: (1) no child camping rate, Anneli to confirm; (2) Phabeni drive time repeats within the post. Already written: do not write a second post on this title. |

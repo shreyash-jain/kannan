@@ -76,6 +76,11 @@ Media does **not** live in the repo — it goes to Cloudinary and is referenced 
 *Append every new one, newest first, with the date and the reason. Never delete an entry
 — supersede it and say so.*
 
+- **Keep a post on its topic; farm detail only where the topic needs it** (marketing,
+  2026-12-26, rental-car post). Asked first for all the Kanaan information, then to "make
+  sure blog cover the topic it about". The farm section was cut to what an arriving
+  traveller needs (rooms, camping, prices, check-in, contacts). *Why:* meals, pet rules and
+  group functions pulled a car-hire guide off its subject.
 - **A comparison price must never read as ours** (client, 2026-12-24, affordable-camping post): a stat card showing R5,437 under "Resort chalet" looked like Kanaan's cost. Put our price first, label the other as not our rate, and describe it as a general guide for the Hazyview district, subject to availability.
 - **Do not name other lodges or resorts in a post** (marketing, 2026-12-21, affordable-camping post): "you can put the price without mentioning a name". Quote the comparison price unnamed, and leave their names and links out of the body, stat cards and Sources. Keep where the figure came from in the page's code comment so it can be re-checked. *Why:* our post should not send readers to another business.
 - **Hazyview resorts mostly hide their rates** (2026-12-18, affordable-camping post). Hazyview Cabanas and ANEW show no nightly price on their own sites until dates are chosen in a booking engine; aggregator prices are not a primary source. Only Kruger Park Lodge's own page publishes one (three-bedroom chalet from R5,437, max 6). Say plainly that others don't publish; don't borrow lekkeslaap figures. *Why:* the verify-against-primary-source rule.
